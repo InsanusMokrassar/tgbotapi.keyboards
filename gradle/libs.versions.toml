@@ -1,11 +1,11 @@
 [versions]
 
-kotlin = "1.9.23"
-kotlin-serialization = "1.6.3"
+kotlin = "2.5.0"
+kotlin-serialization = "1.13.0"
 
-tgbotapi = "15.3.0"
+tgbotapi = "38.1.0"
 
-dokka = "1.9.20"
+dokka = "2.3.1"
 
 [libraries]
 

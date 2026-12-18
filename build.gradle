@@ -7,8 +7,6 @@ buildscript {
     }
 
     dependencies {
-        classpath libs.android.tools.build
-        classpath libs.android.dexcount
         classpath libs.kotlin.gradle.plugin
         classpath libs.kotlin.serialization.plugin
         classpath libs.kotlin.dokka.plugin
@@ -21,6 +19,8 @@ allprojects {
         mavenCentral()
         google()
         maven { url "https://nexus.inmo.dev/repository/maven-releases/" }
+        maven { url "https://packages.jetbrains.team/maven/p/cmp/dev" }
+        maven { url "https://repo.kotlin.link" }
     }
 }
 

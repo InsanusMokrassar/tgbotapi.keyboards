@@ -4,6 +4,7 @@ project.group = "$group"
 // apply from: "$publishGradlePath"
 
 kotlin {
+    jvmToolchain(17)
     jvm {
         compilations.main {
             kotlinOptions {
@@ -37,7 +38,6 @@ kotlin {
         jsTest {
             dependencies {
                 implementation libs.kotlin.test.js
-                implementation libs.kotlin.test.junit
             }
         }
     }
